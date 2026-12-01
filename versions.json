@@ -1,6 +1,6 @@
 {
   "artcraft": "0.41.1",
-  "artcraft-launcher": "0.20.5",
+  "artcraft-launcher": "0.20.7",
   "cadcraft": "v0.21.0",
   "cadcraft-cli": "v0.21.0",
   "craft-anything": "v0.6.1",
@@ -26,14 +26,14 @@
   "pdfcraft-cli": "v0.23.0",
   "photocraft": "v0.23.1",
   "photocraft-cli": "v0.23.1",
-  "solidcraft": "v0.52.0",
-  "solidcraft-cli": "v0.52.0",
+  "solidcraft": "v0.53.0",
+  "solidcraft-cli": "v0.53.0",
   "soundcraft": "v0.21.0",
   "soundcraft-cli": "v0.21.0",
   "texturecraft": "v0.6.1",
   "texturecraft-cli": "v0.6.1",
-  "vectorcraft": "v0.25.0",
-  "vectorcraft-cli": "v0.25.0",
+  "vectorcraft": "v0.25.1",
+  "vectorcraft-cli": "v0.25.1",
   "wordcraft": "v0.19.1",
   "wordcraft-cli": "v0.19.1"
 }
