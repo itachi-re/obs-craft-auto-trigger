@@ -26,14 +26,14 @@
   "pdfcraft-cli": "v0.23.2",
   "photocraft": "v0.23.1",
   "photocraft-cli": "v0.23.1",
-  "solidcraft": "v0.54.1",
-  "solidcraft-cli": "v0.54.1",
+  "solidcraft": "v0.55.0",
+  "solidcraft-cli": "v0.55.0",
   "soundcraft": "v0.21.0",
   "soundcraft-cli": "v0.21.0",
   "texturecraft": "v0.6.1",
   "texturecraft-cli": "v0.6.1",
   "vectorcraft": "v0.25.2",
   "vectorcraft-cli": "v0.25.2",
-  "wordcraft": "v0.19.1",
-  "wordcraft-cli": "v0.19.1"
+  "wordcraft": "v0.20.1",
+  "wordcraft-cli": "v0.20.1"
 }
