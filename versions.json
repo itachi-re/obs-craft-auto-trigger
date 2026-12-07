@@ -13,8 +13,8 @@
   "effectcraft-cli": "v0.26.0",
   "figcraft": "v0.20.0",
   "figcraft-cli": "v0.20.0",
-  "filmcraft": "v0.21.0",
-  "filmcraft-cli": "v0.21.0",
+  "filmcraft": "v0.21.1",
+  "filmcraft-cli": "v0.21.1",
   "gitcraft": "0.4.1",
   "gridcraft": "v0.20.0",
   "gridcraft-cli": "v0.20.0",
@@ -24,8 +24,8 @@
   "materialcraft-cli": "v0.4.1",
   "pdfcraft": "v0.23.2",
   "pdfcraft-cli": "v0.23.2",
-  "photocraft": "v0.24.1",
-  "photocraft-cli": "v0.24.1",
+  "photocraft": "v0.24.2",
+  "photocraft-cli": "v0.24.2",
   "solidcraft": "v0.57.0",
   "solidcraft-cli": "v0.57.0",
   "soundcraft": "v0.21.0",
@@ -34,6 +34,6 @@
   "texturecraft-cli": "v0.7.0",
   "vectorcraft": "v0.25.2",
   "vectorcraft-cli": "v0.25.2",
-  "wordcraft": "v0.20.1",
-  "wordcraft-cli": "v0.20.1"
+  "wordcraft": "v0.20.2",
+  "wordcraft-cli": "v0.20.2"
 }
