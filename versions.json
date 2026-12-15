@@ -1,6 +1,6 @@
 {
   "artcraft": "0.41.1",
-  "artcraft-launcher": "0.20.9",
+  "artcraft-launcher": "0.21.0",
   "cadcraft": "v0.21.0",
   "cadcraft-cli": "v0.21.0",
   "craft-anything": "v0.7.0",
@@ -26,8 +26,8 @@
   "pdfcraft-cli": "v0.23.2",
   "photocraft": "v0.24.6",
   "photocraft-cli": "v0.24.6",
-  "solidcraft": "v0.64.0",
-  "solidcraft-cli": "v0.64.0",
+  "solidcraft": "v0.65.0",
+  "solidcraft-cli": "v0.65.0",
   "soundcraft": "v0.21.0",
   "soundcraft-cli": "v0.21.0",
   "texturecraft": "v0.7.3",
