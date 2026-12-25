@@ -119,6 +119,15 @@ source = "github"
 github = "storytold/texturecraft"
 use_latest_release = true
 
+[stencilcraft]
+source = "github"
+github = "storytold/stencilcraft"
+use_latest_release = true
+
+[stencilcraft-cli]
+source = "github"
+github = "storytold/stencilcraft"
+use_latest_release = true
 
 # ══════════════════════════════════════════════════════════════════════════════
 # Documents, data & slides
